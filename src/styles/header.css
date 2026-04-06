@@ -1,0 +1,26 @@
+header{
+    background-color: #FCBA04;
+    margin: 0;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: #2E5266;
+
+}
+.titulo{
+    text-align: center;
+}
+
+h2{
+ font-size: 20px;
+   
+}
+
+.gifH{
+    width: 100px;
+    height: 100px;
+    margin-right: 10px;
+    border-radius: 200px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
